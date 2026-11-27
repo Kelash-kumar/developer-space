@@ -2,7 +2,22 @@
   "name": "kelas-portfolio",
   "version": "1.0.0",
   "private": true,
-  "scripts": { "dev": "next dev --hostname 127.0.0.1 --port 3107", "build": "next build", "typecheck": "tsc --noEmit" },
-  "dependencies": { "next": "latest", "react": "latest", "react-dom": "latest" },
-  "devDependencies": { "typescript": "^5", "@types/node": "^22", "@types/react": "^19", "@types/react-dom": "^19" }
+  "scripts": {
+    "dev": "node init && next dev --hostname 127.0.0.1 --port 3107",
+    "build": "node init && next build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "dotenv": "^8.2.0",
+    "next": "latest",
+    "node-fetch": "^3.3.2",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "typescript": "^5",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19"
+  }
 }
